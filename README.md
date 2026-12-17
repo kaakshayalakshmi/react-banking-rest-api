@@ -40,3 +40,12 @@ For CURRENT use 36ABCDE1234F1Z5 as sample GSTIN.
 
 Data persists in db.json. This is a local learning demo, not a real banking system.
 Never enter real personal data or commit populated db.json records.
+
+## Validation and API checks
+
+- Invalid customer details stop submission before any API request.
+- Duplicate PAN records are rejected before POST.
+- CURRENT requires a 15-character GSTIN; SAVINGS clears GSTIN.
+- Failed HTTP responses display an error in the form.
+
+Run both local servers to verify the complete browser workflow.
