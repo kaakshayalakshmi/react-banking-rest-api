@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #172b45;
+}
+
+main {
+  max-width: 540px;
+  margin: 32px auto;
+  padding: 16px;
+}
+
+h1 {
+  font-size: 24px;
+  text-align: center;
+}
+
+form {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px #172b4515;
+}
+
+label {
+  display: block;
+  margin-bottom: 14px;
+  font-weight: 600;
+}
+
+input, select {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #aab8c8;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: normal;
+}
+
+input[readonly] {
+  background: #eef2f6;
+}
+
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+.error {
+  display: block;
+  color: #b91c1c;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button {
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 6px;
+  background: #2455a4;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #d5dce5;
+  color: #526174;
+  cursor: not-allowed;
+}
+
+@media (max-width: 480px) {
+  main { margin: 8px auto; }
+  form { padding: 16px; }
+  .actions button { flex: 1; }
+}
