@@ -10,7 +10,7 @@ export default function Field({
       {options ? (
         <select id={name} name={name} value={value}
           onChange={onChange} disabled={disabled}>
-          <option value="">Select account type</option>
+          <option value="">Select{label}</option>
           {options.map((option) => (
             <option key={option} value={option}>{option}</option>
           ))}
